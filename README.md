@@ -1,57 +1,71 @@
-```markdown
 # Outdoor Fabric Resources
 
-This repository contains useful resources about outdoor technical textiles, shading systems, and fabric selection. Whether you are looking for **wholesale fabric**, **awning fabric**, **shade fabric**, or advanced sunscreen materials, the following guides provide detailed information.
+This repository provides useful resources about outdoor technical textiles, shading solutions, and fabric selection.
 
-## Wholesale Fabric
+## 📌 Wholesale Fabric
 
-Learn about high-quality wholesale fabric solutions for commercial and industrial applications.
+High-quality wholesale fabric solutions for manufacturers, distributors, and commercial projects.
 
 https://www.teptext.com/
 
-## Awning Fabric
+---
 
-Discover the characteristics, applications, and advantages of awning fabric for residential and commercial shading systems.
+## 📌 Awning Fabric
+
+Learn about the features, applications, and benefits of awning fabric.
 
 https://www.teptext.com/blog/awning-fabric
 
-## Shade Fabric
+---
 
-Explore how shade fabric improves comfort by reducing heat while maintaining natural daylight and visibility.
+## 📌 Shade Fabric
+
+Discover how shade fabric improves comfort by reducing heat while maintaining visibility.
 
 https://www.teptext.com/blog/what-is-shade-fabric
 
-## UV Fabric
+---
 
-Understand how UV fabric protects outdoor spaces, furniture, and occupants from harmful ultraviolet radiation.
+## 📌 UV Fabric
+
+Explore the advantages of UV-resistant fabrics for outdoor environments.
 
 https://www.teptext.com/blog/uv-fabric
 
-## Outdoor Fabric
+---
 
-Browse a collection of durable outdoor fabric solutions designed for long-term exterior performance.
+## 📌 Outdoor Fabric
+
+Browse durable outdoor fabric solutions designed for long-term performance.
 
 https://www.teptext.com/outdoor-fabrics
 
-## Shade Fabric Openness
+---
 
-Learn how the openness factor influences light transmission, visibility, privacy, and solar protection.
+## 📌 Shade Fabric Openness
+
+Understand the openness factor and how it affects light transmission and privacy.
 
 https://www.teptext.com/blog/what-is-openness-factor-in-solar-screen-fabric
 
-## Fiberglass vs PVC Sunscreen Fabric
+---
 
-Compare fiberglass and PVC sunscreen fabrics to determine which material best fits your project requirements.
+## 📌 Fiberglass vs PVC Sunscreen Fabric
+
+Compare fiberglass and PVC sunscreen fabrics for different outdoor applications.
 
 https://www.teptext.com/blog/fiberglass-vs-pvc-sunscreen-fabric
 
-## Retractable Awning
+---
 
-Discover the best fabric options and material considerations for retractable awning systems.
+## 📌 Retractable Awning
+
+Learn how to choose the best fabric for retractable awning systems.
 
 https://www.teptext.com/blog/retractable-awning-material
 
+---
+
 ## Summary
 
-Selecting the right outdoor textile is essential for achieving durability, weather resistance, and long-term performance. These resources cover everything from wholesale sourcing to technical fabric comparisons, helping manufacturers, architects, distributors, and contractors make informed decisions.
-```
+Choosing the right outdoor fabric improves durability, weather resistance, UV protection, and overall project performance. The resources above provide detailed information for manufacturers, architects, contractors, and distributors.
